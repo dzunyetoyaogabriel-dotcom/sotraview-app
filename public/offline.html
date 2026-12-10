@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hors ligne — SOTRAVIEW</title>
+<style>
+  body{
+    margin:0; min-height:100vh; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; gap:14px; padding:24px; text-align:center;
+    font-family:system-ui,-apple-system,sans-serif; background:#fbfaf7; color:#1c2b26;
+  }
+  .mark{
+    width:64px; height:64px; border-radius:18px; background:#1a6b56;
+    display:flex; align-items:center; justify-content:center; color:#fff; font-size:28px; font-weight:700;
+  }
+  h1{ font-size:18px; margin:6px 0 0; }
+  p{ font-size:14px; color:#5b6b65; max-width:280px; margin:0; line-height:1.5; }
+  button{
+    margin-top:10px; padding:10px 20px; border-radius:10px; border:none;
+    background:#1a6b56; color:#fff; font-size:14px; font-weight:600; cursor:pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="mark">S</div>
+  <h1>Pas de connexion</h1>
+  <p>Cette page n'a pas encore été ouverte sur cet appareil. Les lignes, arrêts et itinéraires déjà enregistrés restent disponibles depuis l'accueil.</p>
+  <button onclick="location.reload()">Réessayer</button>
+  <p style="margin-top:6px"><a href="/" style="color:#1a6b56;font-weight:600">Retour à l'accueil</a></p>
+</body>
+</html>

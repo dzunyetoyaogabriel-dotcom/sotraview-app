@@ -1,0 +1,221 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-sand: var(--sand);
+  --color-clay: var(--clay);
+  --color-clay-foreground: var(--clay-foreground);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.9rem;
+  --background: oklch(0.985 0.008 85);
+  --foreground: oklch(0.22 0.03 150);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.03 150);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.03 150);
+  --primary: oklch(0.45 0.1 165);
+  --primary-foreground: oklch(0.98 0.01 100);
+  --secondary: oklch(0.95 0.02 95);
+  --secondary-foreground: oklch(0.32 0.05 160);
+  --muted: oklch(0.955 0.014 90);
+  --muted-foreground: oklch(0.52 0.03 130);
+  --accent: oklch(0.74 0.15 62);
+  --accent-foreground: oklch(0.24 0.05 60);
+  --sand: oklch(0.93 0.03 88);
+  --clay: oklch(0.55 0.14 40);
+  --clay-foreground: oklch(0.98 0.01 80);
+  --destructive: oklch(0.55 0.2 27);
+  --destructive-foreground: oklch(0.98 0.01 80);
+  --border: oklch(0.9 0.02 95);
+  --input: oklch(0.9 0.02 95);
+  --ring: oklch(0.45 0.1 165);
+  --chart-1: oklch(0.45 0.1 165);
+  --chart-2: oklch(0.74 0.15 62);
+  --chart-3: oklch(0.55 0.14 40);
+  --chart-4: oklch(0.6 0.1 200);
+  --chart-5: oklch(0.5 0.12 300);
+  --sidebar: oklch(0.97 0.012 90);
+  --sidebar-foreground: oklch(0.22 0.03 150);
+  --sidebar-primary: oklch(0.45 0.1 165);
+  --sidebar-primary-foreground: oklch(0.98 0.01 100);
+  --sidebar-accent: oklch(0.93 0.03 88);
+  --sidebar-accent-foreground: oklch(0.24 0.05 60);
+  --sidebar-border: oklch(0.9 0.02 95);
+  --sidebar-ring: oklch(0.45 0.1 165);
+}
+
+.dark {
+  --background: oklch(0.17 0.004 260);
+  --foreground: oklch(0.95 0.004 260);
+  --card: oklch(0.22 0.005 260);
+  --card-foreground: oklch(0.95 0.004 260);
+  --popover: oklch(0.22 0.005 260);
+  --popover-foreground: oklch(0.95 0.004 260);
+  --primary: oklch(0.72 0.12 165);
+  --primary-foreground: oklch(0.16 0.02 160);
+  --secondary: oklch(0.27 0.006 260);
+  --secondary-foreground: oklch(0.95 0.004 260);
+  --muted: oklch(0.27 0.006 260);
+  --muted-foreground: oklch(0.68 0.01 260);
+  --accent: oklch(0.78 0.15 62);
+  --accent-foreground: oklch(0.2 0.04 60);
+  --sand: oklch(0.27 0.01 90);
+  --clay: oklch(0.62 0.14 40);
+  --clay-foreground: oklch(0.15 0.02 60);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.98 0.01 80);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.72 0.12 165);
+  --chart-1: oklch(0.72 0.12 165);
+  --chart-2: oklch(0.78 0.15 62);
+  --chart-3: oklch(0.62 0.14 40);
+  --chart-4: oklch(0.68 0.1 200);
+  --chart-5: oklch(0.62 0.12 300);
+  --sidebar: oklch(0.22 0.005 260);
+  --sidebar-foreground: oklch(0.95 0.004 260);
+  --sidebar-primary: oklch(0.72 0.12 165);
+  --sidebar-primary-foreground: oklch(0.16 0.02 160);
+  --sidebar-accent: oklch(0.27 0.01 90);
+  --sidebar-accent-foreground: oklch(0.95 0.004 260);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.72 0.12 165);
+}
+
+/* Bloc d'accueil : plein vert en clair ; en sombre, carte sombre à reflet vert discret. */
+:root {
+  --hero-fg: var(--primary-foreground);
+}
+.hero-block {
+  background: var(--primary);
+}
+.dark {
+  --hero-fg: oklch(0.95 0.004 260);
+}
+.dark .hero-block {
+  background:
+    radial-gradient(120% 90% at 0% 0%, oklch(0.3 0.06 165 / 0.55), transparent 60%),
+    oklch(0.19 0.012 165);
+  border: 1px solid oklch(0.72 0.12 165 / 0.22);
+}
+
+@layer base {
+  /* Texte plus grand partout (tout est en rem) : taille d origine (100 %). */
+  html {
+    font-size: 100%;
+    /* Comportement d'appli : pas de zoom de la page (pincer, double-tap), pas
+       de redimensionnement automatique du texte, pas de défilement latéral. */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    touch-action: manipulation;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Un champ de saisie à moins de 16 px fait zoomer la page sur iPhone.
+   Hors des couches : prioritaire sur les classes text-sm. */
+input,
+select,
+textarea {
+  font-size: max(16px, 1rem);
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--color-sand);
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  color: var(--color-muted-foreground);
+}
+
+/* Noms d'arrêts sur la carte */
+.leaflet-tooltip.stop-label{background:rgba(255,255,255,.92);border:0;box-shadow:0 1px 3px rgba(0,0,0,.3);color:#0f172a;font-size:11px;font-weight:600;padding:1px 5px;max-width:160px;overflow:hidden;text-overflow:ellipsis}
+.leaflet-tooltip.stop-label::before{display:none}
+.hide-stop-labels .leaflet-tooltip.stop-label{display:none}
+
+/* Écoles et infrastructures */
+.poi-icon{background:none;border:0}
+.poi-icon span{display:flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:9999px;border:1.5px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4);opacity:.8}
+.hide-poi .poi-icon{display:none}
+.hide-poi-labels .leaflet-tooltip.poi-label{display:none}
+.leaflet-tooltip.poi-label{background:transparent;border:0;box-shadow:none;color:#3c4043;font-size:11px;font-weight:600;padding:0;max-width:150px;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff,0 0 3px #fff}
+.hide-stop-labels .leaflet-tooltip.poi-label{display:none}
+.leaflet-tooltip.poi-label::before{display:none}
+
+/* Bus en direct, façon Google Maps */
+.bus-pin{background:none;border:0}
+.bus-pin .b{position:absolute;left:0;bottom:0;transform:translate(-50%,-8px);display:flex;align-items:center;gap:4px;padding:4px 9px 4px 7px;border-radius:9999px;color:#fff;font:700 12px/1 system-ui,sans-serif;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.55);white-space:nowrap}
+.bus-pin .b::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fff}
+.bus-pin .b::before{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-4px;border:4px solid transparent;border-bottom:0;border-top-color:var(--c);z-index:1}

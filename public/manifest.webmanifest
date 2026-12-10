@@ -1,0 +1,16 @@
+{
+  "name": "SOTRAVIEW — Bus SOTRACO Ouagadougou",
+  "short_name": "SOTRAVIEW",
+  "description": "Itinéraires, arrêts et horaires du réseau de bus SOTRACO à Ouagadougou.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#006548",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
