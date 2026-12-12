@@ -20,11 +20,12 @@
 
 ## Architecture
 
-```
- Boîtier GPS (ESP32)  ──HTTPS──▶  /api/ingest  ──▶  Supabase (positions, jetons hachés)
-                                         │                         │
-                              (Cloudflare Worker)                ▼
- Navigateur / téléphone  ◀──────  Application React  ◀──  Realtime / requêtes
+```mermaid
+flowchart LR
+    B["Boîtier GPS<br/>(ESP32)"] -->|HTTPS| I["/api/ingest<br/>(Cloudflare Worker)"]
+    I --> D[("Supabase<br/>positions + jetons hachés")]
+    D --> A["Application React<br/>(carte, direct, itinéraire)"]
+    A --> U["Navigateur / téléphone"]
 ```
 
 - **TanStack Start** (React 19 + Vite + Nitro) déployé sur **Cloudflare Workers**
